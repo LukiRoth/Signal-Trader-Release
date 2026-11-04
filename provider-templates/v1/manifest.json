@@ -1,5 +1,5 @@
 {
-  "catalog_version": 32,
+  "catalog_version": 33,
   "schema_version": 1,
   "templates": [
     {
@@ -266,6 +266,17 @@
       "version": 1
     },
     {
+      "example_message": "🟢XAUUSD🟢\n\nBUY RANGE: 3982-3976\n\nSL 3972\n\nTP :3998/4008",
+      "file": "templates/callistofx_premium_channel.json",
+      "id": "callistofx_premium_channel",
+      "min_app_version": "0.9.0",
+      "name": "🚀 CallistoFx Premium Channel 🚀",
+      "provider_chat_id": -1001623437581,
+      "scope": "signal_parsing",
+      "sha256": "178bc8fff27267f11df33d82f0d0bbe3f6bfb8a018dd908c7d40707cc3b9981f",
+      "version": 1
+    },
+    {
       "example_message": "⬆️ XAUUSD 📍 4775.43\n⚖️ 0.77  ❌ 4762.57\n\n✅ TP1 4778.65\n✅ TP2 4788.29\n\n📳 Powered by Plugin!",
       "file": "templates/golden_fox-vip_signals.json",
       "id": "golden_fox-vip_signals",
@@ -277,5 +288,5 @@
       "version": 1
     }
   ],
-  "updated_at": "2026-10-09T05:31:32Z"
+  "updated_at": "2026-11-02T18:05:11Z"
 }
