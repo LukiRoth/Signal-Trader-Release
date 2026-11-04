@@ -1,5 +1,5 @@
 {
-  "catalog_version": 33,
+  "catalog_version": 37,
   "schema_version": 1,
   "templates": [
     {
@@ -11,6 +11,17 @@
       "provider_chat_id": -1002436426330,
       "scope": "signal_parsing",
       "sha256": "d89d213a56273844ac9cd7ff41ecac263da42243501be78f0da3a3b4e5dda057",
+      "version": 1
+    },
+    {
+      "example_message": "🚀XAUUSD Buy 3941.4-3939.4\n\n✅TP  3944.4\n✅TP  3961.4\n\n🛑SL  3936\n⚠️ Nhận định mang tính tham khảo, không phải khuyến nghị đầu tư, không cam kết lợi nhuận. Mỗi cá nhân tự đánh giá rủi ro, tự quyết định và tự chịu trách nhiệm với mọi giao dịch của mình.",
+      "file": "templates/atm_gold_private.json",
+      "id": "atm_gold_private",
+      "min_app_version": "0.9.0",
+      "name": "ATM GOLD PRIVATE",
+      "provider_chat_id": -1004486192719,
+      "scope": "signal_parsing",
+      "sha256": "eab0571f69728737f5c5032c38702b60515a64c1e4719afedfb3a1c2e67c81d6",
       "version": 1
     },
     {
@@ -57,6 +68,17 @@
       "version": 1
     },
     {
+      "example_message": "GOLD BUY 4039\n\nTP 4042\nTP 4045\nTP 4048\nTP 4051\nTP 4054\n\nSL 4030",
+      "file": "templates/fx_brand.json",
+      "id": "fx_brand",
+      "min_app_version": "0.9.0",
+      "name": "FX BRAND",
+      "provider_chat_id": -1003452092367,
+      "scope": "signal_parsing",
+      "sha256": "6ec0f5c5c3840a1348d4e0eab840c863d5d7e7687713a5ddea41d3adaece3b1b",
+      "version": 1
+    },
+    {
       "example_message": "XAUUSD BUY SIGNAL \n\n🟢 BUY NOW @ 4512\n\n🎯 TP1 : 4545\n🎯 TP2 : 4578\n\n🛑 SL : 4484\n\nBullish momentum building in gold 📈🔥\nManage risk properly and follow your trading plan.\n",
       "file": "templates/forex_trading.json",
       "id": "forex_trading",
@@ -88,6 +110,17 @@
       "scope": "signal_parsing",
       "sha256": "aaedded976633f86c865f7e61b07a3af9fe0185032d9e2c3551f44f2c2fa5a3e",
       "version": 1
+    },
+    {
+      "example_message": "Gold sell   4052-4055\n\nSL: 4064\n\nTP: 4049\nTP: 4046\nTP: 4043\nTP: 4030\n\nTP:open(…",
+      "file": "templates/gt_ionut_vip.json",
+      "id": "gt_ionut_vip",
+      "min_app_version": "0.9.10",
+      "name": "G.T. | Ionut VIP",
+      "provider_chat_id": -1002171818471,
+      "scope": "signal_parsing",
+      "sha256": "852ed9e7b8bf5e9c4f75d79715258a06d656f12397cf95886d4b12ad6ff7c64b",
+      "version": 2
     },
     {
       "example_message": "SETUP #2  - May 28,  2026 \n\n🟢  BUY LIMIT \n\nENTRY: 4382 - 4384\n✔️TakeProfit:  4388\n✔️TakeProfit: 4399\n❗️StopLoss: 4378\n",
@@ -288,5 +321,5 @@
       "version": 1
     }
   ],
-  "updated_at": "2026-11-02T18:05:11Z"
+  "updated_at": "2026-11-04T20:50:13Z"
 }
